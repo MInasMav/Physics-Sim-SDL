@@ -1,0 +1,36 @@
+﻿  Entity.cpp
+  GameManager.cpp
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.h(22,21): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'GameManager.cpp')
+  
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.h(23,21): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'GameManager.cpp')
+  
+  Main.cpp
+  Scene0.cpp
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene0.cpp(102,19): warning C4305: 'argument': truncation from 'double' to 'const float'
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene0.cpp(154,41): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene0.cpp(155,41): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  This is wrong: Vec4 cross(const Vec4& a, const Vec4& b)
+  This questionable: Vec4 inverse(const Vec4& v)
+  Scene1.cpp
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.h(22,21): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'Scene1.cpp')
+  
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.h(23,21): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'Scene1.cpp')
+  
+  This is wrong: Vec4 cross(const Vec4& a, const Vec4& b)
+  This questionable: Vec4 inverse(const Vec4& v)
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.cpp(65,18): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.cpp(66,18): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.cpp(148,36): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.cpp(149,36): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.cpp(157,37): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.cpp(158,37): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.cpp(166,36): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\SDL_Project\Scene1.cpp(167,36): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  Timer.cpp
+  Window.cpp
+  Generating Code...
+  SDL_Project.vcxproj -> C:\Users\mavro\OneDrive\Documents\Coding\Game Physics 1\SDL_Project25.0.1\SDL_Project25.0.1\Debug\SDL_Project.exe
